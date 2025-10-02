@@ -1,0 +1,6 @@
+# FPGA build artifacts
+*.json
+*.asc
+*.bin
+*.vcd
+top_sim
